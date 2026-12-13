@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090713">
+<title>WALY STORE | PlayStation Digital Games</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Orbitron:wght@500;700;800&display=swap');
+:root{--bg:#080711;--panel:#121020;--panel2:#19152b;--cyan:#00f5ff;--pink:#ff2bd6;--purple:#8b5cf6;--muted:#aaa6bd;--white:#f7f4ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#281044 0,transparent 38%),radial-gradient(ellipse at 5% 40%,#071e30 0,transparent 30%),var(--bg);color:var(--white);font-family:Cairo,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.topline{height:3px;background:linear-gradient(90deg,var(--cyan),var(--pink),var(--purple))}
+header{position:sticky;top:0;z-index:20;background:#090713eF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff14}.nav{max-width:1200px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:800 25px Orbitron,Cairo,sans-serif;letter-spacing:1px;color:#fff;text-shadow:0 0 10px var(--cyan),0 0 24px #00f5ff66}.brand span{color:var(--pink);text-shadow:0 0 12px var(--pink)}.navlinks{display:flex;gap:22px;color:#d4cfe4;font-size:14px}.navlinks a:hover{color:var(--cyan)}.support{border:1px solid #00f5ff77;background:#00f5ff12;color:var(--cyan);border-radius:30px;padding:9px 14px;font-weight:800;white-space:nowrap}
+.hero{max-width:1200px;margin:44px auto 26px;padding:28px 22px 18px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}.eyebrow{color:var(--cyan);font:700 12px Orbitron,sans-serif;letter-spacing:2px}.hero h1{font-size:clamp(34px,5vw,62px);line-height:1.2;margin:12px 0}.hero h1 em{font-style:normal;color:var(--pink);text-shadow:0 0 22px #ff2bd655}.hero p{color:#c0bbd0;line-height:1.9;max-width:620px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{border:0;cursor:pointer;border-radius:12px;padding:12px 20px;font-weight:900;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}.primary{background:linear-gradient(100deg,var(--cyan),#6dfff5);color:#071015;box-shadow:0 0 22px #00f5ff35}.secondary{background:#ffffff0b;color:#fff;border:1px solid #ffffff2b}.hero-art{min-height:270px;position:relative;border:1px solid #ffffff20;border-radius:24px;overflow:hidden;background:linear-gradient(140deg,#14142d,#261039 55%,#082d38);box-shadow:0 0 45px #8b5cf622}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #00f5ff55;border-radius:50%;width:310px;height:310px;top:-35px;right:10%;box-shadow:0 0 30px #00f5ff25,inset 0 0 30px #00f5ff20}.hero-art:after{width:220px;height:220px;top:10px;right:22%;border-color:#ff2bd677;box-shadow:0 0 35px #ff2bd633}.hero-console{position:absolute;inset:0;display:grid;place-items:center;text-align:center;z-index:1}.hero-console strong{font:800 clamp(35px,6vw,66px) Orbitron,sans-serif;text-shadow:0 0 18px var(--cyan),0 0 40px #ff2bd6;color:white}.hero-console small{display:block;color:var(--cyan);letter-spacing:5px;margin-top:10px}
+.ticker-wrap{max-width:1200px;margin:10px auto 44px;padding:0 22px}.ticker-label{font-size:12px;color:var(--muted);margin-bottom:10px}.ticker{overflow:hidden;border:1px solid #ffffff16;border-radius:14px;background:#ffffff08;padding:12px 0;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}.ticker-track{display:flex;gap:28px;width:max-content;animation:scroll 75s linear infinite}.ticker:hover .ticker-track{animation-play-state:paused}.ticker-item{display:flex;align-items:center;gap:10px;white-space:nowrap;color:#e6e1f2;font-size:13px}.ticker-item img{width:42px;height:52px;object-fit:cover;border-radius:6px;border:1px solid #ffffff30}.ticker-item b{color:var(--cyan)}@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.section{max-width:1200px;margin:0 auto;padding:0 22px 60px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}.section h2{font-size:28px;margin:0}.section h2 span{color:var(--cyan)}.section-head p{color:var(--muted);font-size:13px;margin:5px 0 0}.tools{display:flex;gap:10px;margin:20px 0;flex-wrap:wrap}.tools input{flex:1;min-width:200px;background:#ffffff0b;border:1px solid #ffffff24;border-radius:12px;padding:12px 15px;color:#fff;outline:none}.tools input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #00f5ff18}.filter{background:#171329;border:1px solid #ffffff22;color:#ddd;border-radius:10px;padding:10px 14px;cursor:pointer}.filter.active{border-color:var(--cyan);color:var(--cyan);background:#00f5ff12}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.game{background:linear-gradient(155deg,#19152b,#100e1d);border:1px solid #ffffff18;border-radius:17px;overflow:hidden;transition:.25s;cursor:pointer;position:relative}.game:hover{transform:translateY(-5px);border-color:#00f5ff88;box-shadow:0 12px 35px #00f5ff13}.cover{height:205px;position:relative;background:#211b35;overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover;transition:.4s}.game:hover .cover img{transform:scale(1.05)}.cover:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#100e1d)}.tag{position:absolute;top:10px;right:10px;z-index:2;background:#090713d9;border:1px solid #00f5ff77;color:var(--cyan);font-size:10px;padding:4px 9px;border-radius:30px}.game-info{padding:13px}.game-info h3{font-size:15px;line-height:1.5;min-height:45px;margin:0 0 7px}.game-info p{font-size:11px;color:var(--muted);margin:0 0 12px}.price-row{display:flex;justify-content:space-between;align-items:center;gap:8px}.price{font-weight:900;color:var(--cyan);font-size:17px}.small-btn{background:#ff2bd619;color:#ff82e8;border:1px solid #ff2bd655;padding:7px 10px;border-radius:9px;cursor:pointer;font-size:12px;font-weight:800}
+.info-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.info-box{background:#ffffff08;border:1px solid #ffffff17;border-radius:14px;padding:17px}.info-box b{color:var(--cyan)}.info-box p{color:var(--muted);font-size:12px;line-height:1.8;margin:5px 0 0}
+footer{border-top:1px solid #ffffff18;background:#080610;padding:28px 22px;text-align:center;color:var(--muted);font-size:12px}.footer-brand{font:800 22px Orbitron;color:#fff;margin-bottom:8px}.footer-brand span{color:var(--pink)}.support-line{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);font-weight:800;margin:10px}
+.modal-backdrop{position:fixed;inset:0;background:#03020bd9;z-index:50;display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.show{display:flex}.modal{width:min(760px,100%);max-height:90vh;overflow:auto;background:#141126;border:1px solid #00f5ff66;border-radius:20px;box-shadow:0 0 50px #00f5ff22;position:relative}.modal-top{display:grid;grid-template-columns:220px 1fr;gap:20px;padding:22px}.modal-top img{width:100%;height:280px;object-fit:cover;border-radius:12px}.modal h2{margin:0 0 10px;font-size:23px}.modal p{color:#c1bbd0;line-height:1.8;font-size:13px}.modal-meta{color:var(--cyan);font-size:12px;margin:10px 0}.close{position:absolute;left:13px;top:10px;background:#ffffff18;border:0;color:#fff;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:18px;z-index:2}.purchase{border-top:1px solid #ffffff1a;padding:20px 22px}.purchase h3{margin:0 0 12px}.purchase-options{display:flex;gap:10px;flex-wrap:wrap}.purchase-options label{flex:1;min-width:140px;border:1px solid #ffffff25;padding:12px;border-radius:12px;cursor:pointer;background:#ffffff08}.purchase-options input{accent-color:#00f5ff}.purchase-options strong{display:block;color:var(--cyan);font-size:18px}.checkout{width:100%;margin-top:14px}.notice{position:fixed;bottom:22px;left:50%;transform:translate(-50%,130px);z-index:80;background:#141126;border:1px solid var(--cyan);box-shadow:0 0 25px #00f5ff35;padding:12px 20px;border-radius:12px;color:#fff;transition:.35s;text-align:center;max-width:90vw}.notice.show{transform:translate(-50%,0)}.empty{display:none;color:var(--muted);padding:25px;text-align:center;grid-column:1/-1}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.hero{grid-template-columns:1fr}.hero-art{min-height:220px}.navlinks{display:none}}
+@media(max-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.cover{height:165px}.game-info{padding:10px}.game-info h3{font-size:13px}.price{font-size:15px}.section h2{font-size:23px}.modal-top{grid-template-columns:105px 1fr;padding:17px;gap:12px}.modal-top img{height:160px}.modal h2{font-size:18px}.modal p{font-size:12px}.nav{padding:12px 15px}.brand{font-size:21px}.support{font-size:11px;padding:8px 10px}.hero{padding:20px 16px}.section,.ticker-wrap{padding-left:15px;padding-right:15px}.info-strip{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><nav class="nav">
+<a class="brand" href="#">WALY <span>STORE</span></a>
+<div class="navlinks"><a href="#games">الألعاب</a><a href="#how">طريقة الشراء</a><a href="#support">الدعم الفني</a></div>
+<a class="support" href="tel:01050477319">☎ الدعم 01050477319</a>
+</nav></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">PLAYSTATION DIGITAL GAMES</div>
+<h1>اللعبة اللي بتحبها…<br><em>بسعر يفرّحك.</em></h1>
+<p>اختار لعبتك، اعرف تفاصيلها وحجمها، وحدد نظام الحساب المناسب ليك. عالم الجيمينج أقرب ليك مع WALY STORE.</p>
+<div class="hero-actions"><a class="btn primary" href="#games">اكتشف الألعاب ↓</a><a class="btn secondary" href="https://wa.me/201050477319?text=مرحباً%20WALY%20STORE" target="_blank" rel="noopener">تواصل للشراء</a></div>
+</div>
+<div class="hero-art"><div class="hero-console"><div><strong>WALY<br>STORE</strong><small>PLAY MORE • PAY LESS</small></div></div></div>
+</section>
+<div class="ticker-wrap"><div class="ticker-label">اختيارات من مكتبة الألعاب — مرّر المؤشر للإيقاف</div><div class="ticker"><div class="ticker-track" id="tickerTrack"></div></div></div>
+<section class="section" id="games">
+<div class="section-head"><div><h2>مكتبة <span>الألعاب</span></h2><p>اضغط على أي لعبة علشان تشوف التفاصيل والصور والحجم قبل الشراء.</p></div><span class="eyebrow">PS4 LIBRARY</span></div>
+<div class="tools"><input id="search" type="search" placeholder="ابحث عن لعبة..."><button class="filter active" data-filter="all">الكل</button><button class="filter" data-filter="action">أكشن</button><button class="filter" data-filter="shooter">تصويب</button><button class="filter" data-filter="adventure">مغامرات</button></div>
+<div class="grid" id="gameGrid"><div class="empty" id="empty">مفيش لعبة بالاسم ده. جرّب بحث تاني.</div></div>
+<div class="info-strip" id="how">
+<div class="info-box"><b>01 — اختار لعبتك</b><p>افتح صفحة اللعبة واقرأ الوصف والحجم التقريبي قبل ما تقرر.</p></div>
+<div class="info-box"><b>02 — اختار نوع الحساب</b><p>Primary بـ 250 جنيه أو Secondary بـ 150 جنيه لكل لعبة.</p></div>
+<div class="info-box"><b>03 — أكّد طلبك</b><p>زر إتمام الشراء يفتح واتساب برسالة طلب جاهزة على رقم المتجر لتأكيد التفاصيل.</p></div>
+</div>
+</section>
+</main>
+<footer id="support">
+<div class="footer-brand">WALY <span>STORE</span></div>
+<div>Play more ... pay less</div>
+<a class="support-line" href="tel:01050477319"><span aria-hidden="true">🎧</span> For support call 01050477319</a>
+<div>الإشعارات داخل الموقع فقط • الأسعار بالجنيه المصري</div>
+<div style="margin-top:10px">© 2026 WALY STORE. All rights reserved.</div>
+</footer>
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modal"><button class="close" id="closeModal" aria-label="إغلاق">×</button>
+<div class="modal-top"><img id="modalImage" alt="غلاف اللعبة"><div><div class="eyebrow">GAME DETAILS</div><h2 id="modalTitle"></h2><div class="modal-meta" id="modalGenre"></div><p id="modalDescription"></p><p><b>الحجم التقريبي:</b> <span id="modalSize"></span><br><small style="color:#8f89a2">قد يختلف الحجم حسب التحديثات والمنطقة والنسخة.</small></p></div></div>
+<div class="purchase"><h3>اختار نوع الحساب</h3><div class="purchase-options">
+<label><input type="radio" name="accountType" value="Primary" checked> Primary<strong>250 EGP</strong></label>
+<label><input type="radio" name="accountType" value="Secondary"> Secondary<strong>150 EGP</strong></label>
+</div><button class="btn primary checkout" id="checkout">إتمام الشراء عبر واتساب</button></div>
+</div></div>
+<div class="notice" id="notice" role="status" aria-live="polite"></div>
+<script>
+const phone='201050477319';
+const games=[
+{id:'gtav',name:'GTA V',genre:'action',genreAr:'أكشن • عالم مفتوح',size:'حوالي 90–100 GB',desc:'عالم مفتوح ضخم في لوس سانتوس، يجمع بين القصة والمهمات والقيادة والاستكشاف. اللعبة مناسبة لمحبي الحرية والمهمات المتنوعة.',app:271590},
+{id:'gtatrilogy',name:'GTA Trilogy',genre:'action',genreAr:'أكشن • عالم مفتوح',size:'حوالي 20–25 GB',desc:'مجموعة تضم ثلاث مغامرات كلاسيكية من سلسلة GTA: GTA III وVice City وSan Andreas بنسخ محسّنة.',app:1547000},
+{id:'mw2019',name:'Call of Duty: Modern Warfare (2019)',genre:'shooter',genreAr:'تصويب • حربي',size:'حوالي 100–150 GB',desc:'تجربة Call of Duty عصرية بقصة سينمائية ومواجهات تكتيكية. حجم التثبيت يتغير كثيراً حسب الحزم والتحديثات.',app:2000950},
+{id:'wwii',name:'Call of Duty: WWII',genre:'shooter',genreAr:'تصويب • الحرب العالمية الثانية',size:'حوالي 70–90 GB',desc:'تعود السلسلة إلى أجواء الحرب العالمية الثانية من خلال حملة قصصية ومواجهات جماعية.',app:476600},
+{id:'spiderman',name:'Spider-Man Remastered',genre:'action',genreAr:'أكشن • أبطال خارقون',size:'حوالي 45–55 GB',desc:'تقمّص دور Spider-Man وتأرجح بين مباني نيويورك، وواجه الأعداء في قصة مليئة بالحركة.',app:1817070},
+{id:'tlou1',name:'The Last of Us Remastered',genre:'adventure',genreAr:'مغامرات • قصة ونجاة',size:'حوالي 45–50 GB',desc:'رحلة قصصية مؤثرة في عالم ما بعد الكارثة، تركّز على الاستكشاف والنجاة والعلاقة بين الشخصيات.',app:1888930},
+{id:'tlou2',name:'The Last of Us Part II',genre:'adventure',genreAr:'مغامرات • قصة ونجاة',size:'حوالي 75–80 GB',desc:'استكمال درامي لعالم The Last of Us مع استكشاف وقتال وتفاصيل قصصية عميقة.',app:2531310},
+{id:'ac',name:'Assassin’s Creed',genre:'action',genreAr:'أكشن • تسلل ومغامرات',size:'يختلف حسب الجزء — غالباً 30–60 GB',desc:'سلسلة مغامرات تاريخية تجمع بين الاستكشاف والتسلل والقتال. اسأل الدعم عن الجزء المتاح تحديداً قبل تأكيد الطلب.',app:582160},
+{id:'mw2',name:'Call of Duty: Modern Warfare II (2022)',genre:'shooter',genreAr:'تصويب • حربي',size:'حوالي 100–150 GB',desc:'جزء حديث من Modern Warfare بحملة قصصية ومحتوى جماعي. قد تحتاج إلى حزم تثبيت منفصلة.',app:1962660},
+{id:'bo6',name:'Call of Duty: Black Ops 6',genre:'shooter',genreAr:'تصويب • تجسس وحركة',size:'حوالي 100–150 GB',desc:'تجربة Black Ops بقصة تجسس وحركة وأطوار متعددة. الحجم يختلف حسب الحزم المثبتة.',app:2933620},
+{id:'bo3',name:'Call of Duty: Black Ops III',genre:'shooter',genreAr:'تصويب • خيال علمي',size:'حوالي 60–80 GB',desc:'قتال سريع بطابع مستقبلي، مع حملة وأطوار جماعية وزومبي.',app:311210},
+{id:'coldwar',name:'Call of Duty: Black Ops Cold War',genre:'shooter',genreAr:'تصويب • الحرب الباردة',size:'حوالي 90–130 GB',desc:'قصة تجسس تدور في فترة الحرب الباردة، مع أطوار متعددة ومحتوى زومبي.',app:1985810},
+{id:'minecraft',name:'Minecraft',genre:'adventure',genreAr:'بناء • بقاء وإبداع',size:'حوالي 1–2 GB (وقد يزيد مع العوالم)',desc:'عالم مفتوح للبناء والاستكشاف والبقاء. اصنع عالمك الخاص والعب بالطريقة التي تناسبك.',app:null}
+];
+const cover=(g)=>g.app?`https://cdn.cloudflare.steamstatic.com/steam/apps/${g.app}/library_600x900.jpg`:'https://images.unsplash.com/photo-1607513746994-51f730a44832?auto=format&fit=crop&w=600&q=80';
+const grid=document.getElementById('gameGrid'), ticker=document.getElementById('tickerTrack'), notice=document.getElementById('notice');
+let selected=null,filter='all';
+function toast(msg){notice.textContent=msg;notice.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>notice.classList.remove('show'),2600)}
+function card(g){return `<article class="game" data-id="${g.id}" tabindex="0" role="button" aria-label="تفاصيل ${g.name}"><div class="cover"><span class="tag">PS4</span><img loading="lazy" src="${cover(g)}" alt="غلاف ${g.name}" onerror="this.onerror=null;this.src='https://placehold.co/600x900/171329/00f5ff?text=WALY+STORE'"></div><div class="game-info"><h3>${g.name}</h3><p>${g.genreAr}</p><div class="price-row"><span class="price">250 / 150 EGP</span><button class="small-btn" type="button">التفاصيل</button></div></div></article>`}
+function render(){const q=document.getElementById('search').value.trim().toLowerCase();const list=games.filter(g=>(filter==='all'||g.genre===filter)&&g.name.toLowerCase().includes(q));grid.innerHTML=list.map(card).join('')+'<div class="empty" id="empty">مفيش لعبة بالاسم ده. جرّب بحث تاني.</div>';document.getElementById('empty').style.display=list.length?'none':'block';grid.querySelectorAll('.game').forEach(el=>{const open=()=>showGame(el.dataset.id);el.addEventListener('click',open);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})})}
+function showGame(id){selected=games.find(g=>g.id===id);if(!selected)return;document.getElementById('modalTitle').textContent=selected.name;document.getElementById('modalGenre').textContent=selected.genreAr;document.getElementById('modalDescription').textContent=selected.desc;document.getElementById('modalSize').textContent=selected.size;const im=document.getElementById('modalImage');im.src=cover(selected);im.onerror=()=>{im.onerror=null;im.src='https://placehold.co/600x900/171329/00f5ff?text=WALY+STORE'};im.alt='غلاف '+selected.name;document.getElementById('modalBackdrop').classList.add('show');document.body.style.overflow='hidden'}
+function close(){document.getElementById('modalBackdrop').classList.remove('show');document.body.style.overflow=''}
+function checkout(){if(!selected)return;const type=document.querySelector('input[name="accountType"]:checked').value;const price=type==='Primary'?250:150;const msg=`مرحباً WALY STORE، أريد طلب اللعبة: ${selected.name}%0Aنوع الحساب: ${type}%0Aالسعر: ${price} جنيه%0Aمن فضلكم أكدوا التوفر والتفاصيل.`;toast('جاري فتح واتساب لتأكيد الطلب...');window.open(`https://wa.me/${phone}?text=${encodeURIComponent(`مرحباً WALY STORE، أريد طلب اللعبة: ${selected.name}\nنوع الحساب: ${type}\nالسعر: ${price} جنيه\nمن فضلكم أكدوا التوفر والتفاصيل.`)}`,'_blank','noopener');}
+render();
+const doubled=[...games,...games];ticker.innerHTML=doubled.map(g=>`<div class="ticker-item"><img loading="lazy" src="${cover(g)}" alt=""><span>${g.name} <b>• PS4</b></span></div>`).join('');
+document.getElementById('search').addEventListener('input',render);
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;render()}));
+document.getElementById('closeModal').addEventListener('click',close);
+document.getElementById('modalBackdrop').addEventListener('click',e=>{if(e.target.id==='modalBackdrop')close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.getElementById('checkout').addEventListener('click',checkout);
+document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>toast('سيتم فتح تطبيق الاتصال على رقم الدعم.')));
+</script>
+</body></html>
